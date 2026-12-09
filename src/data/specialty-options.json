@@ -1,0 +1,9 @@
+[
+{"id":"seal","specialty":1,"label":["Восстановить посадочное место","Reseat the seal"],"effects":{"energy":-16,"hull":4}},
+{"id":"cryo","specialty":5,"label":["Подготовить контролируемое пробуждение","Stage a monitored wake"],"effects":{"wake":0.08,"energy":-16,"idea":0.85}},
+{"id":"charter","specialty":3,"label":["Искать компромисс с делегатами","Broker a compromise"],"effects":{"trust":11.9}},
+{"id":"dust","specialty":6,"label":["Уточнить границы потока на малой тяге","Refine the crossing at low thrust"],"effects":{"energy":-0.14,"speed":-0.003,"knowledge":0.66}},
+{"id":"stock","specialty":4,"label":["Сопоставить груз с цифровым журналом","Compare cargo with the digital ledger"],"effects":{"knowledge":-1.1,"trust":7.74}},
+{"id":"trade","specialty":0,"label":["Назначить нейтрального наблюдателя","Assign a neutral observer"],"effects":{"trust":5.9}},
+{"id":"spectrum","specialty":2,"label":["Сверить архив с бортовым калибратором","Cross-check the archive with ship calibration"],"effects":{"energy":-8,"knowledge":3.3}}
+]

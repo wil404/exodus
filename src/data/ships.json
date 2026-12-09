@@ -1,0 +1,122 @@
+[
+  {
+    "id": "pathfinder",
+    "name": "Pathfinder",
+    "capacity": 250,
+    "cryo": 85,
+    "crew": 48,
+    "dry": 640000,
+    "thrust": 4400000,
+    "cruise": 0.14,
+    "hull": 125,
+    "energy": 5050,
+    "food": 425,
+    "cargo": 7,
+    "budget": 125,
+    "cost": 25,
+    "probes": 3,
+    "landers": 1,
+    "kit": 2,
+    "color": "#7adbe5",
+    "description": [
+      "Короткий корпус и мощный двигатель делают этот корабль самым быстрым. Малые запасы и одно посадочное судно требуют тщательно выбирать маршрут.",
+      "A short hull and a powerful drive make this the fastest ship. Modest reserves and a single lander make route selection important."
+    ]
+  },
+  {
+    "id": "pioneer",
+    "name": "Pioneer",
+    "capacity": 1000,
+    "cryo": 420,
+    "crew": 160,
+    "dry": 2450000,
+    "thrust": 13100000,
+    "cruise": 0.115,
+    "hull": 180,
+    "energy": 16500,
+    "food": 1640,
+    "cargo": 12,
+    "budget": 145,
+    "cost": 45,
+    "probes": 5,
+    "landers": 2,
+    "kit": 2,
+    "color": "#86baff",
+    "description": [
+      "Корабль общего назначения с просторным трюмом и двумя посадочными аппаратами. Подходит для первой экспедиции к ближайшей звезде.",
+      "A general-purpose ship with a roomy cargo bay and two landers. Suited to a first expedition to a nearby star."
+    ]
+  },
+  {
+    "id": "odyssey",
+    "name": "Odyssey",
+    "capacity": 2500,
+    "cryo": 1180,
+    "crew": 360,
+    "dry": 5900000,
+    "thrust": 27200000,
+    "cruise": 0.105,
+    "hull": 225,
+    "energy": 37000,
+    "food": 4480,
+    "cargo": 17,
+    "budget": 170,
+    "cost": 65,
+    "probes": 9,
+    "landers": 2,
+    "kit": 3,
+    "color": "#a5c1f3",
+    "description": [
+      "Два жилых кольца и усиленная ферма корпуса подходят для длительного перелёта. Девять зондов позволяют обследовать несколько систем.",
+      "Twin habitat rings and a reinforced spine favor long voyages. Nine probes support surveys across several systems."
+    ]
+  },
+  {
+    "id": "leviathan",
+    "name": "Leviathan",
+    "capacity": 10000,
+    "cryo": 5900,
+    "crew": 950,
+    "dry": 23800000,
+    "thrust": 97000000,
+    "cruise": 0.092,
+    "hull": 335,
+    "energy": 136000,
+    "food": 16600,
+    "cargo": 25,
+    "budget": 195,
+    "cost": 88,
+    "probes": 7,
+    "landers": 4,
+    "kit": 4,
+    "color": "#e1b58a",
+    "description": [
+      "Тяжёлый транспорт с бронированными отсеками и четырьмя посадочными аппаратами. Большой экипаж и криофлот увеличивают ежедневный расход энергии.",
+      "An armored heavy transport with four landers. Its large crew and cryogenic vaults raise daily energy use."
+    ]
+  },
+  {
+    "id": "genesis",
+    "name": "Genesis",
+    "capacity": 25000,
+    "cryo": 16250,
+    "crew": 2100,
+    "dry": 62000000,
+    "thrust": 217000000,
+    "cruise": 0.08,
+    "hull": 430,
+    "energy": 318000,
+    "food": 44600,
+    "cargo": 34,
+    "budget": 220,
+    "cost": 112,
+    "probes": 10,
+    "landers": 5,
+    "kit": 5,
+    "color": "#8adac0",
+    "description": [
+      "Ковчег поколений с тремя жилыми кольцами и самым вместительным трюмом. Длительный перелёт даёт больше времени для развития политических движений.",
+      "A generation ark with three habitat rings and the largest cargo bay. Its slower voyage gives political movements more time to develop."
+    ]
+  }
+]

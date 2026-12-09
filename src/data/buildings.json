@@ -1,0 +1,146 @@
+[
+  {
+    "id": "hab",
+    "name": [
+      "Жилой комплекс",
+      "Habitation dome"
+    ],
+    "energy": 47,
+    "days": 35,
+    "load": 0.3,
+    "effect": "housing",
+    "gain": 150
+  },
+  {
+    "id": "solar",
+    "name": [
+      "Солнечная электростанция",
+      "Solar array"
+    ],
+    "energy": 36,
+    "days": 30,
+    "load": 0.08,
+    "effect": "solar",
+    "gain": 3
+  },
+  {
+    "id": "farm",
+    "name": [
+      "Гидропонная ферма",
+      "Hydroponic farm"
+    ],
+    "energy": 32,
+    "days": 40,
+    "load": 0.7,
+    "effect": "food",
+    "gain": 2.55
+  },
+  {
+    "id": "fission",
+    "name": [
+      "Поверхностный реактор",
+      "Surface reactor"
+    ],
+    "energy": 84,
+    "days": 80,
+    "load": 0.15,
+    "effect": "power",
+    "gain": 5.1
+  },
+  {
+    "id": "outpost",
+    "name": [
+      "Герметичное убежище",
+      "Pressure shelter"
+    ],
+    "energy": 24,
+    "days": 22,
+    "load": 0.15,
+    "effect": "housing",
+    "gain": 65
+  },
+  {
+    "id": "bunker",
+    "name": [
+      "Радиационное убежище",
+      "Radiation shelter"
+    ],
+    "energy": 37,
+    "days": 33,
+    "load": 0.15,
+    "effect": "housing",
+    "gain": 90
+  },
+  {
+    "id": "warehouse",
+    "name": [
+      "Склад запасов",
+      "Supply depot"
+    ],
+    "energy": 31,
+    "days": 28,
+    "load": 0.11,
+    "effect": "reserve",
+    "gain": 180
+  },
+  {
+    "id": "pad",
+    "name": [
+      "Посадочная площадка",
+      "Landing pad"
+    ],
+    "energy": 44,
+    "days": 30,
+    "load": 0.16,
+    "effect": "logistics",
+    "gain": 55
+  },
+  {
+    "id": "school",
+    "name": [
+      "Школа",
+      "School"
+    ],
+    "energy": 26,
+    "days": 33,
+    "load": 0.18,
+    "effect": "stability",
+    "gain": 8
+  },
+  {
+    "id": "council",
+    "name": [
+      "Совет поселения",
+      "Settlement council"
+    ],
+    "energy": 35,
+    "days": 38,
+    "load": 0.14,
+    "effect": "stability",
+    "gain": 12
+  },
+  {
+    "id": "comms",
+    "name": [
+      "Наземный центр связи",
+      "Surface comms relay"
+    ],
+    "energy": 47,
+    "days": 44,
+    "load": 0.42,
+    "effect": "logistics",
+    "gain": 45
+  },
+  {
+    "id": "greenhouses",
+    "name": [
+      "Тепличный кластер",
+      "Greenhouse cluster"
+    ],
+    "energy": 77,
+    "days": 62,
+    "load": 1.55,
+    "effect": "food",
+    "gain": 5.4
+  }
+]

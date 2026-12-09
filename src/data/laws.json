@@ -1,0 +1,422 @@
+[
+  {
+    "id": "ration",
+    "name": [
+      "Нормирование питания",
+      "Food rationing"
+    ],
+    "effects": {
+      "food": -0.12
+    },
+    "trust": -5,
+    "minYear": 0
+  },
+  {
+    "id": "education",
+    "name": [
+      "Всеобщее образование",
+      "Universal education"
+    ],
+    "effects": {
+      "knowledge": 0.32,
+      "upkeep": 0.06
+    },
+    "trust": 5,
+    "minYear": 0
+  },
+  {
+    "id": "overtime",
+    "name": [
+      "Удлинённые смены",
+      "Extended duty shifts"
+    ],
+    "effects": {
+      "wear": 0.1,
+      "upkeep": -0.12
+    },
+    "trust": -7,
+    "minYear": 5
+  },
+  {
+    "id": "assembly",
+    "name": [
+      "Свобода собраний",
+      "Freedom of assembly"
+    ],
+    "effects": {
+      "idea": -0.05,
+      "deliberation": 5
+    },
+    "trust": 5,
+    "minYear": 0
+  },
+  {
+    "id": "families",
+    "name": [
+      "Поддержка семей",
+      "Family support"
+    ],
+    "effects": {
+      "births": 0.13,
+      "food": 0.07,
+      "gene": -0.04
+    },
+    "trust": 5,
+    "minYear": 0
+  },
+  {
+    "id": "housing",
+    "name": [
+      "Очередь на жильё",
+      "Housing allocation"
+    ],
+    "effects": {
+      "gene": -0.06,
+      "deliberation": 2
+    },
+    "trust": 4,
+    "minYear": 0
+  },
+  {
+    "id": "citizens",
+    "name": [
+      "Гражданство по рождению",
+      "Birthright citizenship"
+    ],
+    "effects": {
+      "idea": -0.04,
+      "deliberation": 4
+    },
+    "trust": 4,
+    "minYear": 3
+  },
+  {
+    "id": "audit",
+    "name": [
+      "Независимый аудит",
+      "Independent audit"
+    ],
+    "effects": {
+      "upkeep": -0.08,
+      "deliberation": 4
+    },
+    "trust": 5,
+    "minYear": 0
+  },
+  {
+    "id": "shifts",
+    "name": [
+      "Безопасные смены",
+      "Safe duty shifts"
+    ],
+    "effects": {
+      "wear": -0.17,
+      "upkeep": 0.05
+    },
+    "trust": 3,
+    "minYear": 0
+  },
+  {
+    "id": "reserve",
+    "name": [
+      "Стратегический резерв",
+      "Strategic reserves"
+    ],
+    "effects": {
+      "food": -0.07,
+      "idea": -0.05
+    },
+    "trust": -2,
+    "minYear": 0
+  },
+  {
+    "id": "mandate",
+    "name": [
+      "Открытый мандат AURORA",
+      "Public AURORA mandate"
+    ],
+    "effects": {
+      "deliberation": 6,
+      "upkeep": 0.045
+    },
+    "trust": 3,
+    "minYear": 0
+  },
+  {
+    "id": "retrain",
+    "name": [
+      "Переподготовка",
+      "Retraining provision"
+    ],
+    "effects": {
+      "knowledge": 0.21,
+      "upkeep": 0.075
+    },
+    "trust": 3,
+    "minYear": 0
+  },
+  {
+    "id": "settle",
+    "name": [
+      "Самоуправление поселений",
+      "Settlement self-government"
+    ],
+    "effects": {
+      "settle": 0.19,
+      "idea": -0.1
+    },
+    "trust": 5,
+    "minYear": 0,
+    "surface": true
+  },
+  {
+    "id": "trade",
+    "name": [
+      "Открытая ведомость пайков",
+      "Public ration ledger"
+    ],
+    "effects": {
+      "food": -0.06,
+      "deliberation": 3
+    },
+    "trust": 3,
+    "minYear": 2
+  },
+  {
+    "id": "ombudsman",
+    "name": [
+      "Гражданский омбудсмен",
+      "Civil ombudsman"
+    ],
+    "effects": {
+      "deliberation": 5,
+      "upkeep": 0.035
+    },
+    "trust": 4,
+    "minYear": 0
+  },
+  {
+    "id": "apprentice",
+    "name": [
+      "Ученичество",
+      "Apprenticeships"
+    ],
+    "effects": {
+      "knowledge": 0.17,
+      "wear": -0.045
+    },
+    "trust": 3,
+    "minYear": 0
+  },
+  {
+    "id": "workshare",
+    "name": [
+      "Сокращённая рабочая неделя",
+      "Work sharing"
+    ],
+    "effects": {
+      "wear": -0.09,
+      "upkeep": 0.08
+    },
+    "trust": 5,
+    "minYear": 3
+  },
+  {
+    "id": "stewards",
+    "name": [
+      "Экологические нормативы",
+      "Ecological standards"
+    ],
+    "effects": {
+      "food": -0.075,
+      "upkeep": 0.045
+    },
+    "trust": 2,
+    "minYear": 0
+  },
+  {
+    "id": "charter",
+    "name": [
+      "Хартия независимости",
+      "Independence charter"
+    ],
+    "effects": {
+      "idea": -0.16,
+      "settle": 0.19,
+      "deliberation": 4
+    },
+    "trust": 4,
+    "minYear": 12
+  },
+  {
+    "id": "pensions",
+    "name": [
+      "Пенсии после службы",
+      "Retirement provision"
+    ],
+    "effects": {
+      "food": 0.06,
+      "knowledge": 0.1
+    },
+    "trust": 4,
+    "minYear": 0
+  },
+  {
+    "id": "scholarship",
+    "name": [
+      "Стипендии наставников",
+      "Instructor stipends"
+    ],
+    "effects": {
+      "knowledge": 0.23,
+      "food": 0.045
+    },
+    "trust": 3,
+    "minYear": 0
+  },
+  {
+    "id": "privacy",
+    "name": [
+      "Тайна переписки",
+      "Communications privacy"
+    ],
+    "effects": {
+      "deliberation": 4,
+      "idea": -0.035
+    },
+    "trust": 4,
+    "minYear": 0
+  },
+  {
+    "id": "farms",
+    "name": [
+      "Гидропонные кооперативы",
+      "Hydroponic cooperatives"
+    ],
+    "effects": {
+      "food": -0.11,
+      "upkeep": 0.04
+    },
+    "trust": 3,
+    "minYear": 0
+  },
+  {
+    "id": "repair",
+    "name": [
+      "Контроль обслуживания",
+      "Maintenance review"
+    ],
+    "effects": {
+      "wear": -0.12,
+      "upkeep": -0.035
+    },
+    "trust": 1,
+    "minYear": 0
+  },
+  {
+    "id": "safety",
+    "name": [
+      "Защита информаторов",
+      "Whistleblower protections"
+    ],
+    "effects": {
+      "deliberation": 6,
+      "idea": -0.035
+    },
+    "trust": 4,
+    "minYear": 0
+  },
+  {
+    "id": "frontier",
+    "name": [
+      "Поселенческие квоты",
+      "Settlement quotas"
+    ],
+    "effects": {
+      "settle": 0.16,
+      "food": 0.05
+    },
+    "trust": -3,
+    "minYear": 0,
+    "surface": true
+  },
+  {
+    "id": "kinship",
+    "name": [
+      "Добровольный реестр родства",
+      "Voluntary kinship registry"
+    ],
+    "effects": {
+      "gene": -0.14,
+      "knowledge": 0.05
+    },
+    "trust": 2,
+    "minYear": 0
+  },
+  {
+    "id": "archiveCommons",
+    "name": [
+      "Открытый архив",
+      "Open archive"
+    ],
+    "effects": {
+      "knowledge": 0.31,
+      "upkeep": 0.07
+    },
+    "trust": 3,
+    "minYear": 1
+  },
+  {
+    "id": "earthAccord",
+    "name": [
+      "Договор с Землёй",
+      "Earth accord"
+    ],
+    "effects": {
+      "idea": 0.19,
+      "deliberation": 2
+    },
+    "trust": 2,
+    "minYear": 2
+  },
+  {
+    "id": "tradition",
+    "name": [
+      "Сохранение семейных традиций",
+      "Family tradition charter"
+    ],
+    "effects": {
+      "idea": 0.18,
+      "gene": 0.08
+    },
+    "trust": 3,
+    "minYear": 2
+  },
+  {
+    "id": "discretion",
+    "name": [
+      "Мандат командованию",
+      "Command discretion"
+    ],
+    "effects": {
+      "idea": 0.16,
+      "wear": 0.08,
+      "deliberation": -5
+    },
+    "trust": -4,
+    "minYear": 2
+  },
+  {
+    "id": "deliberation",
+    "name": [
+      "Открытые слушания",
+      "Public hearings"
+    ],
+    "effects": {
+      "deliberation": 7,
+      "upkeep": 0.065
+    },
+    "trust": 3,
+    "minYear": 1
+  }
+]

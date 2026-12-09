@@ -1,0 +1,203 @@
+[
+  {
+    "id": "loyalists",
+    "name": [
+      "Земная лояльность",
+      "Earth loyalists"
+    ],
+    "doctrine": [
+      "Верность мандату",
+      "Fidelity to the mandate"
+    ],
+    "description": [
+      "Сильная приверженность исходной миссии укрепляет сторонников Земли.",
+      "Strong belief in the original mission strengthens the supporters of Earth."
+    ],
+    "laws": [
+      "earthAccord",
+      "reserve",
+      "audit"
+    ],
+    "opposes": [
+      "charter"
+    ],
+    "threshold": 25
+  },
+  {
+    "id": "autonomists",
+    "name": [
+      "Автономисты",
+      "Autonomists"
+    ],
+    "doctrine": [
+      "Политическая самостоятельность",
+      "Political independence"
+    ],
+    "description": [
+      "Растут, когда теряется вера в исходную миссию и падает доверие к назначенному капитану.",
+      "Grow as belief in the original mission and trust in its captain fall."
+    ],
+    "laws": [
+      "charter",
+      "settle",
+      "privacy",
+      "citizens"
+    ],
+    "opposes": [
+      "earthAccord",
+      "discretion"
+    ],
+    "threshold": 24
+  },
+  {
+    "id": "civic",
+    "name": [
+      "Гражданская ассамблея",
+      "Civic assembly"
+    ],
+    "doctrine": [
+      "Представительство секций",
+      "Habitat representation"
+    ],
+    "description": [
+      "Высокий уровень знаний и спорные решения мостика усиливают запрос на представительство.",
+      "Strong knowledge reserves and disputed bridge decisions strengthen demand for representation."
+    ],
+    "laws": [
+      "assembly",
+      "deliberation",
+      "ombudsman",
+      "citizens"
+    ],
+    "opposes": [
+      "discretion"
+    ],
+    "threshold": 22
+  },
+  {
+    "id": "order",
+    "name": [
+      "Сторонники порядка",
+      "Order advocates"
+    ],
+    "doctrine": [
+      "Единое командование",
+      "Unified command"
+    ],
+    "description": [
+      "Растут при кризисах, повреждениях корпуса и падении доверия к управлению.",
+      "Grow during crises, hull damage and declining trust in leadership."
+    ],
+    "laws": [
+      "discretion",
+      "repair",
+      "reserve",
+      "ration"
+    ],
+    "opposes": [
+      "assembly"
+    ],
+    "threshold": 23
+  },
+  {
+    "id": "archivists",
+    "name": [
+      "Архивисты",
+      "Archivists"
+    ],
+    "doctrine": [
+      "Знания для будущих поколений",
+      "Knowledge for future generations"
+    ],
+    "description": [
+      "Чем больше людей видят утрату знаний, тем чаще они объединяются ради обучения.",
+      "The more knowledge the crew sees disappearing, the stronger the movement for education."
+    ],
+    "laws": [
+      "archiveCommons",
+      "education",
+      "apprentice",
+      "scholarship"
+    ],
+    "opposes": [
+      "overtime"
+    ],
+    "threshold": 21
+  },
+  {
+    "id": "solidarity",
+    "name": [
+      "Союз взаимопомощи",
+      "Mutual aid union"
+    ],
+    "doctrine": [
+      "Общие резервы",
+      "Shared reserves"
+    ],
+    "description": [
+      "Дефицит еды и рост числа иждивенцев повышают поддержку общего распределения.",
+      "Food shortages and more dependents strengthen support for shared distribution."
+    ],
+    "laws": [
+      "farms",
+      "housing",
+      "trade",
+      "pensions",
+      "families"
+    ],
+    "opposes": [
+      "overtime"
+    ],
+    "threshold": 22
+  },
+  {
+    "id": "lineage",
+    "name": [
+      "Хранители родов",
+      "Lineage keepers"
+    ],
+    "doctrine": [
+      "Преемственность семей",
+      "Continuity of families"
+    ],
+    "description": [
+      "Растут при высоком показателе «Ген» и утрате знакомого порядка. Предлагают семейные правила и учёт родства.",
+      "Grow as close-kin risk increases and familiar practices fade. They propose family protections and kinship records."
+    ],
+    "laws": [
+      "tradition",
+      "kinship",
+      "families",
+      "privacy"
+    ],
+    "opposes": [
+      "workshare"
+    ],
+    "threshold": 22
+  },
+  {
+    "id": "integrators",
+    "name": [
+      "Союз открытых общин",
+      "Open communities alliance"
+    ],
+    "doctrine": [
+      "Связь между секциями",
+      "Cooperation across habitats"
+    ],
+    "description": [
+      "Высокий показатель «Ген» побуждает людей искать контакты и общий учёт между общинами.",
+      "High close-kin risk drives demand for more contact and shared records across habitats."
+    ],
+    "laws": [
+      "kinship",
+      "citizens",
+      "housing",
+      "retrain"
+    ],
+    "opposes": [
+      "tradition"
+    ],
+    "threshold": 22
+  }
+]

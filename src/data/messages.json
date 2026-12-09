@@ -1,0 +1,162 @@
+{
+  "bridgeStart": [
+    "Мостик принял управление",
+    "The bridge has assumed command"
+  ],
+  "clearance": [
+    "Манифест закрыт. Следите за прочностью корпуса, запасом энергии и едой.",
+    "The manifest is closed. Monitor hull integrity, energy and food."
+  ],
+  "auroraStart": [
+    "AURORA в сети",
+    "AURORA online"
+  ],
+  "clockStart": [
+    "Выберите темп времени. Прогноз расхода энергии доступен в навигации.",
+    "Select a time rate. Navigation shows the energy forecast."
+  ],
+  "arrive": [
+    "Вход в систему {value}",
+    "Arrived at {value}"
+  ],
+  "surveyComplete": [
+    "Этап планетарной разведки завершён",
+    "Planetary survey stage complete"
+  ],
+  "delayDue": [
+    "Вступили в силу последствия прежнего решения",
+    "Consequences of an earlier decision took effect"
+  ],
+  "stable": [
+    "Поселение самодостаточно",
+    "Settlement is self-sufficient"
+  ],
+  "orbitalStable": [
+    "Орбитальный ковчег самодостаточен",
+    "The orbital ark is self-sufficient"
+  ],
+  "failure": [
+    "Экспедиция потеряна",
+    "Expedition lost"
+  ],
+  "course": [
+    "Новый курс: {value}",
+    "New course: {value}"
+  ],
+  "repair": [
+    "Корпус отремонтирован",
+    "Hull repaired"
+  ],
+  "repealed": [
+    "Отменено: {value}",
+    "Repealed: {value}"
+  ],
+  "signalSent": [
+    "Пакет отправлен на Землю",
+    "Packet transmitted to Earth"
+  ],
+  "surveyStart": [
+    "Разведка начата",
+    "Planetary survey started"
+  ],
+  "settled": [
+    "Основано поселение на {value}",
+    "Settlement founded on {value}"
+  ],
+  "built": [
+    "Построено: {value}",
+    "Construction complete: {value}"
+  ],
+  "appointment": [
+    "Вступает в должность {value}",
+    "Taking command: {value}"
+  ],
+  "captainDeath": [
+    "Мостик объявил о смерти капитана {value}",
+    "The bridge announced the death of Captain {value}"
+  ],
+  "voteRejected": [
+    "Голосование отклонило предложение",
+    "The vote rejected the motion"
+  ],
+  "voteGovernment": [
+    "Принята новая форма правления",
+    "A new government was ratified"
+  ],
+  "reviewOpened": [
+    "Начат пересмотр мандата: {value}",
+    "Mandate review opened: {value}"
+  ],
+  "reviewRenewed": [
+    "Мандат подтверждён: {value}",
+    "Mandate renewed: {value}"
+  ],
+  "interim": [
+    "Обязанности капитана выполняет коллективная вахта",
+    "A collective watch is acting in place of the captain"
+  ],
+  "earthMandate": [
+    "Получено решение Земли о мандате",
+    "Earth’s mandate decision received"
+  ],
+  "factionAppeared": [
+    "Оформилось движение: {value}",
+    "A movement has formed: {value}"
+  ],
+  "factionSupport": [
+    "Капитан поддержал движение: {value}",
+    "The captain endorsed: {value}"
+  ],
+  "factionSuppress": [
+    "Капитан ограничил влияние движения: {value}",
+    "The captain curtailed: {value}"
+  ],
+  "factionDemand": [
+    "Фракция предложила закон: {value}",
+    "Faction proposed a law: {value}"
+  ],
+  "demandRejected": [
+    "Предложение фракции отклонено: {value}",
+    "Faction proposal rejected: {value}"
+  ],
+  "demandExpired": [
+    "Предложение фракции осталось без ответа: {value}",
+    "Faction proposal expired: {value}"
+  ],
+  "reportReply": [
+    "Земля признала отчёт об экспедиции",
+    "Earth acknowledged the expedition report"
+  ],
+  "reportResult": [
+    "Публичное подтверждение подняло доверие к мостику и укрепило приверженность миссии.",
+    "Public acknowledgment raised trust in command and reinforced belief in the mission."
+  ],
+  "archiveReply": [
+    "С Земли получены учебные архивы",
+    "Teaching records received from Earth"
+  ],
+  "archiveResult": [
+    "Материалы восстановили часть утраченных знаний экипажа.",
+    "The records restored some of the crew’s lost knowledge."
+  ],
+  "charterReply": [
+    "Земля ответила на запрос о самоуправлении",
+    "Earth answered the autonomy petition"
+  ],
+  "charterResult": [
+    "Ответ поддержал доверие к переговорам и усилил спор о целях миссии.",
+    "The response supported confidence in negotiations and sharpened debate over the mission."
+  ],
+  "deferredDecision": [
+    "Решение отложено, доверие к капитану упало",
+    "The decision was deferred, reducing trust in the captain"
+  ],
+  "woken": [
+    "Группа выведена из криосна",
+    "A group has awakened from cryosleep"
+  ],
+  "shortage": [
+    "Вахта докладывает о нехватке запасов",
+    "The watch reports a supply shortage"
+  ]
+}

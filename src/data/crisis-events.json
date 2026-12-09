@@ -1,0 +1,670 @@
+[
+  {
+    "id": "charter-copy",
+    "channel": "politics",
+    "role": 10,
+    "year": 0,
+    "scenario": "colony",
+    "opening": 135,
+    "title": [
+      "Мандат первых поселенцев",
+      "The first settlers’ mandate"
+    ],
+    "body": [
+      "В переданном с Земли уставе сказано, кто выбирает планету, но не сказано, кто будет управлять поселением. Пассажиры хотят заранее дать ответ.",
+      "Earth’s charter names who chooses the planet but omits who governs after landing. Passengers want that settled now."
+    ],
+    "options": [
+      {
+        "label": [
+          "Подтвердить общий мандат",
+          "Reaffirm the shared mandate"
+        ],
+        "effects": {
+          "idea": 6,
+          "trust": 4
+        }
+      },
+      {
+        "label": [
+          "Пообещать местное самоуправление",
+          "Promise local self-government"
+        ],
+        "effects": {
+          "idea": -3,
+          "trust": 8
+        },
+        "delay": [
+          900,
+          {
+            "idea": 4
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "founder-notes",
+    "channel": "civil",
+    "role": 11,
+    "year": 0,
+    "scenario": "colony",
+    "opening": 360,
+    "after": [
+      "charter-copy",
+      0,
+      210
+    ],
+    "title": [
+      "Издание устава",
+      "Publishing the charter"
+    ],
+    "body": [
+      "Наставники обсуждают, как объяснить первый устав детям, которые родятся в полёте.",
+      "Instructors are debating how to teach the original charter to children born in transit."
+    ],
+    "options": [
+      {
+        "label": [
+          "Публиковать вместе с объяснениями",
+          "Publish an annotated edition"
+        ],
+        "effects": {
+          "knowledge": 5,
+          "idea": 4
+        }
+      },
+      {
+        "label": [
+          "Оставить только оригинал",
+          "Keep the original text"
+        ],
+        "effects": {
+          "idea": 6,
+          "knowledge": -3
+        }
+      }
+    ]
+  },
+  {
+    "id": "emergency-manifest",
+    "channel": "civil",
+    "role": 10,
+    "year": 0,
+    "scenario": "exodus",
+    "opening": 45,
+    "priority": 3,
+    "title": [
+      "Имена в аварийном манифесте",
+      "Names on the emergency manifest"
+    ],
+    "body": [
+      "Во время спешной эвакуации семьи оказались разделены. Часть пассажиров просит вскрыть запечатанные списки, часть боится, что списки однажды попадут обратно на Землю.",
+      "Hasty evacuation separated families. Some passengers want the sealed list opened while others fear it could one day reach Earth."
+    ],
+    "options": [
+      {
+        "label": [
+          "Создать закрытую справочную",
+          "Open a private registry"
+        ],
+        "effects": {
+          "trust": 7,
+          "gene": -3,
+          "energy": -45
+        },
+        "delay": [
+          600,
+          {
+            "knowledge": 4
+          }
+        ]
+      },
+      {
+        "label": [
+          "Опубликовать списки на борту",
+          "Publish the list aboard"
+        ],
+        "effects": {
+          "gene": -6,
+          "trust": -5,
+          "idea": 4
+        }
+      }
+    ]
+  },
+  {
+    "id": "exodus-testimony",
+    "channel": "earth",
+    "role": 10,
+    "year": 0,
+    "scenario": "exodus",
+    "opening": 470,
+    "after": [
+      "emergency-manifest",
+      1,
+      360
+    ],
+    "title": [
+      "Свидетельства об отлёте",
+      "Departure testimony"
+    ],
+    "body": [
+      "После публикации списков часть жителей собрала свидетельства о последних часах на Земле. Они спорят, хранить их на борту или передавать на Землю.",
+      "After publishing the list, some residents gathered accounts of the last hours on Earth. They disagree on whether Earth should receive them."
+    ],
+    "options": [
+      {
+        "label": [
+          "Пусть решения принимают авторы",
+          "Let the witnesses decide"
+        ],
+        "effects": {
+          "trust": 6,
+          "knowledge": 6
+        }
+      },
+      {
+        "label": [
+          "Запечатать архив свидетельств",
+          "Seal the record"
+        ],
+        "effects": {
+          "idea": 6,
+          "trust": -4
+        },
+        "delay": [
+          900,
+          {
+            "idea": -6
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "archive-access",
+    "channel": "knowledge",
+    "role": 11,
+    "year": 0,
+    "scenario": "archive",
+    "opening": 70,
+    "priority": 3,
+    "title": [
+      "Ключи от архива",
+      "Who holds the archive keys"
+    ],
+    "body": [
+      "На Земле доступ к архиву имели хранители. Теперь поколения на борту зависят от того, кто сможет преподавать по этим записям.",
+      "On Earth only stewards had access. Future generations aboard depend on who can teach from those records."
+    ],
+    "options": [
+      {
+        "label": [
+          "Открыть архив для всех",
+          "Open the archive to everyone"
+        ],
+        "effects": {
+          "knowledge": 9,
+          "trust": 5,
+          "energy": -75
+        }
+      },
+      {
+        "label": [
+          "Ограничить доступ наставниками",
+          "Limit access to instructors"
+        ],
+        "effects": {
+          "knowledge": 5,
+          "idea": 5,
+          "trust": -4
+        },
+        "delay": [
+          680,
+          {
+            "knowledge": -5
+          }
+        ]
+      },
+      {
+        "label": [
+          "Сделать независимые учебные копии",
+          "Make independent teaching copies"
+        ],
+        "effects": {
+          "knowledge": 13,
+          "energy": -110
+        },
+        "skill": "teaching"
+      }
+    ]
+  },
+  {
+    "id": "archive-federation",
+    "channel": "knowledge",
+    "role": 11,
+    "year": 0,
+    "scenario": "archive",
+    "opening": 480,
+    "after": [
+      "archive-access",
+      0,
+      360
+    ],
+    "title": [
+      "Особые собрания",
+      "Special collections"
+    ],
+    "body": [
+      "В открытом архиве появились каталоги, составленные в разных жилых секциях. Двум каталогам понадобился общий указатель.",
+      "The open archive now contains catalogs from different habitat sections. Two collections need a common index."
+    ],
+    "options": [
+      {
+        "label": [
+          "Объединить каталоги",
+          "Merge the catalogs"
+        ],
+        "effects": {
+          "knowledge": 8,
+          "trust": 3
+        }
+      },
+      {
+        "label": [
+          "Оставить местные каталоги",
+          "Keep the regional catalogs"
+        ],
+        "effects": {
+          "idea": -3,
+          "knowledge": 5,
+          "trust": 5
+        }
+      }
+    ]
+  },
+  {
+    "id": "crew-petition",
+    "channel": "politics",
+    "role": 10,
+    "year": 0,
+    "crisis": true,
+    "title": [
+      "Петиция против капитана",
+      "Petition against the captain"
+    ],
+    "body": [
+      "Делегаты передали подписи с требованием пересмотреть полномочия капитана. Если мостик проигнорирует петицию, раскол может углубиться.",
+      "Delegates delivered signatures demanding a review of the captain’s mandate. Ignoring the petition could deepen the split."
+    ],
+    "options": [
+      {
+        "label": [
+          "Передать петицию на пересмотр мандата",
+          "Refer the petition for mandate review"
+        ],
+        "effects": {
+          "review": 1,
+          "trust": 3
+        }
+      },
+      {
+        "label": [
+          "Пообещать перемены в ближайшие месяцы",
+          "Promise changes in the coming months"
+        ],
+        "effects": {
+          "trust": 8,
+          "idea": -3
+        },
+        "delay": [
+          160,
+          {
+            "trust": -9
+          }
+        ]
+      },
+      {
+        "label": [
+          "Пригласить петиционеров на переговоры",
+          "Invite petitioners to negotiate"
+        ],
+        "effects": {
+          "trust": 13,
+          "idea": 2
+        },
+        "skill": "mediation"
+      },
+      {
+        "label": [
+          "Предложить открытый разговор с экипажем",
+          "Offer an open meeting with the crew"
+        ],
+        "effects": {
+          "trust": 12,
+          "idea": 3
+        },
+        "trait": "empathetic"
+      },
+      {
+        "label": [
+          "Отстранить делегатов от переговоров",
+          "Remove the delegates from negotiations"
+        ],
+        "effects": {
+          "trust": -9,
+          "influence": -17,
+          "idea": 4
+        },
+        "trait": "hardline"
+      }
+    ]
+  },
+  {
+    "id": "shadow-committee",
+    "channel": "politics",
+    "role": 5,
+    "year": 0,
+    "crisis": true,
+    "title": [
+      "Тайный комитет",
+      "A clandestine committee"
+    ],
+    "body": [
+      "Несколько смен потребовали не выполнять новые распоряжения без подписи их делегата. Представители собрались в закрытом отсеке.",
+      "Several watches refuse new orders without a delegate’s signature. Their representatives have moved into a closed compartment."
+    ],
+    "options": [
+      {
+        "label": [
+          "Открыть разбирательство по мандату",
+          "Open a mandate inquiry"
+        ],
+        "effects": {
+          "review": 1,
+          "trust": 4
+        }
+      },
+      {
+        "label": [
+          "Развести участников по сменам",
+          "Separate the disputing watches"
+        ],
+        "effects": {
+          "trust": 2,
+          "knowledge": -4
+        },
+        "delay": [
+          120,
+          {
+            "trust": -5
+          }
+        ]
+      },
+      {
+        "label": [
+          "Изолировать организаторов заговора",
+          "Isolate the organizers"
+        ],
+        "effects": {
+          "trust": -11,
+          "influence": -23,
+          "idea": 4
+        },
+        "trait": "hardline"
+      },
+      {
+        "label": [
+          "Передать временные полномочия старшим вахтам",
+          "Give senior watches temporary authority"
+        ],
+        "effects": {
+          "trust": 9,
+          "influence": -9,
+          "idea": -4
+        },
+        "specialty": 0
+      }
+    ]
+  },
+  {
+    "id": "mutiny",
+    "channel": "politics",
+    "role": 1,
+    "year": 0,
+    "crisis": true,
+    "title": [
+      "Попытка переворота",
+      "Attempted mutiny"
+    ],
+    "body": [
+      "Часть вахт отказала капитану в подчинении. Они предлагают передать управление временной группе и ждут решения остальных секций.",
+      "Some watches refuse the captain’s authority. They want to install an interim group and are waiting for the other sections to decide."
+    ],
+    "options": [
+      {
+        "label": [
+          "Добиться перемирия и передать вопрос на пересмотр",
+          "Agree a truce and open a review"
+        ],
+        "effects": {
+          "review": 1,
+          "trust": 10,
+          "idea": -5
+        }
+      },
+      {
+        "label": [
+          "Признать временный совет",
+          "Recognize the interim council"
+        ],
+        "effects": {
+          "review": 2,
+          "trust": 13,
+          "idea": -8
+        }
+      },
+      {
+        "label": [
+          "Закрыть доступ бунтующей вахте к мостику",
+          "Bar the rebellious watch from the bridge"
+        ],
+        "effects": {
+          "trust": -10,
+          "influence": -30,
+          "idea": 4,
+          "hull": -9
+        },
+        "delay": [
+          210,
+          {
+            "trust": -6
+          }
+        ],
+        "trait": "hardline"
+      },
+      {
+        "label": [
+          "Договориться о компромиссе между вахтами",
+          "Negotiate a settlement between watches"
+        ],
+        "effects": {
+          "trust": 18,
+          "idea": 3,
+          "influence": -8
+        },
+        "skill": "mediation"
+      }
+    ]
+  },
+  {
+    "id": "ration-debate",
+    "channel": "civil",
+    "role": 10,
+    "year": 0,
+    "condition": "food",
+    "title": [
+      "Продовольственный спор",
+      "A dispute over rations"
+    ],
+    "body": [
+      "После сводки о расходе еды пассажиры требуют объяснить, кто должен первым сократить свой паёк.",
+      "Passengers want to know whose ration will be cut first after seeing the latest food report."
+    ],
+    "options": [
+      {
+        "label": [
+          "Открыть обсуждение норм",
+          "Open a ration meeting"
+        ],
+        "effects": {
+          "trust": 6,
+          "food": -10,
+          "idea": 2
+        }
+      },
+      {
+        "label": [
+          "Сократить расход на общей кухне",
+          "Reduce common galley waste"
+        ],
+        "effects": {
+          "food": 15,
+          "trust": -3
+        }
+      },
+      {
+        "label": [
+          "Ввести принудительную норму",
+          "Impose compulsory rationing"
+        ],
+        "effects": {
+          "food": 45,
+          "trust": -9,
+          "idea": -3
+        },
+        "delay": [
+          180,
+          {
+            "trust": -4
+          }
+        ],
+        "trait": "hardline"
+      }
+    ]
+  },
+  {
+    "id": "ring-fever",
+    "channel": "medical",
+    "role": 3,
+    "year": 0,
+    "condition": "crowded",
+    "title": [
+      "Лихорадка в жилом секторе",
+      "Fever in the habitation ring"
+    ],
+    "body": [
+      "Одна из вахт сообщила о группе заболевших. Капитан должен решить, тратить ли резерв на отдельное помещение и изменение графика.",
+      "One watch reports a cluster of illness. The captain must decide whether to reserve a compartment and rearrange shifts."
+    ],
+    "options": [
+      {
+        "label": [
+          "Освободить помещение и разнести смены",
+          "Clear a compartment and stagger shifts"
+        ],
+        "effects": {
+          "energy": -60,
+          "food": -8,
+          "trust": 5
+        }
+      },
+      {
+        "label": [
+          "Организовать наблюдение по отсекам",
+          "Ask each deck to monitor its residents"
+        ],
+        "effects": {
+          "casualties": 0.009,
+          "trust": -6
+        },
+        "delay": [
+          55,
+          {
+            "casualties": 0.005,
+            "idea": -3
+          }
+        ]
+      },
+      {
+        "label": [
+          "Передать приоритет опытной группе помощи",
+          "Give trained responders priority access"
+        ],
+        "effects": {
+          "energy": -38,
+          "casualties": 0.002,
+          "trust": 5
+        },
+        "skill": "firstAid"
+      }
+    ]
+  },
+  {
+    "id": "kinship-register",
+    "channel": "civil",
+    "role": 11,
+    "year": 0,
+    "condition": "gene",
+    "title": [
+      "Исчезающие ветви семей",
+      "Family lines growing smaller"
+    ],
+    "body": [
+      "Перепись показывает, что новые семьи всё чаще происходят из одних и тех же ветвей. Наставники предлагают открыть добровольный реестр родства.",
+      "A census shows a growing share of families descending from the same few lines. Instructors propose a voluntary kinship register."
+    ],
+    "options": [
+      {
+        "label": [
+          "Поддержать добровольный реестр",
+          "Support the voluntary register"
+        ],
+        "effects": {
+          "gene": -11,
+          "trust": 4,
+          "knowledge": 3
+        }
+      },
+      {
+        "label": [
+          "Назначить следующее пробуждение",
+          "Wake a group of sleepers"
+        ],
+        "effects": {
+          "wake": 0.2,
+          "gene": -9,
+          "energy": -40
+        },
+        "needsSleepers": true
+      },
+      {
+        "label": [
+          "Оставить выбор каждой общине",
+          "Leave the decision to each community"
+        ],
+        "effects": {
+          "idea": -3,
+          "trust": 4
+        },
+        "delay": [
+          720,
+          {
+            "gene": 8
+          }
+        ]
+      }
+    ]
+  }
+]

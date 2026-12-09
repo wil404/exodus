@@ -1,0 +1,18 @@
+[
+  {
+    "url": "https://www.astro.gsu.edu/RECONS/TOP100.posted.htm",
+    "scope": "Rounded J2000 positions, distances and spectral classes for the nearby stellar catalogue"
+  },
+  {
+    "url": "https://simbad.u-strasbg.fr/simbad/sim-id?Ident=Teegarden%27s+star",
+    "scope": "Teegarden's Star"
+  },
+  {
+    "url": "https://simbad.u-strasbg.fr/simbad/sim-id?Ident=Gliese+667+A",
+    "scope": "Gliese 667"
+  },
+  {
+    "url": "https://exoplanetarchive.ipac.caltech.edu/overview/Proxima%20Cen",
+    "scope": "Confirmed Proxima Centauri b; unmeasured surface game parameters are simulated"
+  }
+]
